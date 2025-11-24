@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg,
+        #E8F4F8 0%,
+        #F5E6F1 25%,
+        #FFE5E5 50%,
+        #FFF4E6 75%,
+        #F0F8E8 100%);
+    padding: 20px;
+    color: #4a4a4a;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.content {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 30px;
+    padding: 60px 40px;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+    backdrop-filter: blur(10px);
+}
+
+.icon-container {
+    margin-bottom: 30px;
+}
+
+.app-icon {
+    width: 120px;
+    height: 120px;
+    border-radius: 26px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease;
+}
+
+.app-icon:hover {
+    transform: scale(1.05);
+}
+
+.app-name {
+    font-size: 2.5em;
+    font-weight: 700;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #8B9DC3, #C9A0DC, #F4A5A5, #F4C28F);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.tagline {
+    font-size: 1.2em;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 50px;
+    font-weight: 400;
+}
+
+.support-section {
+    background: linear-gradient(135deg, rgba(200, 160, 220, 0.1), rgba(244, 165, 165, 0.1));
+    border-radius: 20px;
+    padding: 40px 30px;
+    margin-bottom: 40px;
+}
+
+.support-section h2 {
+    font-size: 1.8em;
+    color: #5a5a5a;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.support-message {
+    font-size: 1.05em;
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.email-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 32px;
+    background: linear-gradient(135deg, #A8BDDB, #D4B4E0);
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 1.1em;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(168, 189, 219, 0.4);
+}
+
+.email-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(168, 189, 219, 0.5);
+    background: linear-gradient(135deg, #96ABD0, #C9A0DC);
+}
+
+.email-button svg {
+    flex-shrink: 0;
+}
+
+footer {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+footer p {
+    color: #999;
+    font-size: 0.9em;
+}
+
+@media (max-width: 640px) {
+    .content {
+        padding: 40px 25px;
+        border-radius: 20px;
+    }
+
+    .app-icon {
+        width: 100px;
+        height: 100px;
+    }
+
+    .app-name {
+        font-size: 2em;
+    }
+
+    .tagline {
+        font-size: 1.05em;
+        margin-bottom: 35px;
+    }
+
+    .support-section {
+        padding: 30px 20px;
+    }
+
+    .support-section h2 {
+        font-size: 1.5em;
+    }
+
+    .email-button {
+        font-size: 1em;
+        padding: 14px 24px;
+    }
+}
